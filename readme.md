@@ -1,5 +1,7 @@
 # Reolink Doorbell Chime ESP32 Conversion
 
+[![CI](https://github.com/tomwilkie/doorbell/actions/workflows/ci.yml/badge.svg)](https://github.com/tomwilkie/doorbell/actions/workflows/ci.yml)
+
 I brought a Reolink Doorbell Chime and was disappointed to find I couldn’t use it with Home Assistant - it seems to pair directly with the Reolink Doorbell, and I have a Unifi doorbell.  Instead of throwing it away, I thought I would crack it open and see if I could flash my own firmware to it - but I didn’t recognise the chip.
 
 <img src="pics/internals.jpeg" width="600" alt="New Internals">
